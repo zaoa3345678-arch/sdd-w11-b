@@ -14,5 +14,5 @@ CATEGORIES = [
 ]
 LOCATIONS = ["圖書館", "餐廳", "體育館", "教室", "操場"]
 
-# 同一人最多可認領幾件
+# 同一人最多可認領幾件物品
 MAX_CLAIMS_PER_PERSON = 2
