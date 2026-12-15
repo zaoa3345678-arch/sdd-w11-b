@@ -60,7 +60,6 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-yaml
   smoke:                 # 加分 B：上線後確認大家看到的是新版本
     needs: deploy
     runs-on: ubuntu-latest
